@@ -27,8 +27,8 @@ export class AppModule {
 
 ## Inputs
 
-* `placeholder?:string` - not required, by default: 'Select Date'. Text, that will be shown until date range not selected by user or programmatically.
-* `format?:string` - not required, by default: 'DD/MM/YYYY'. The format in which the selected date will be displayed. Support formats that availible in [moment.js](https://momentjs.com/docs/#/displaying/format/) 
+* `placeholder?:string = 'Select Date'` - Text, that will be shown until date range not selected by user or programmatically.
+* `format?:string = 'DD/MM/YYYY'` - The format in which the selected date will be displayed. Support formats that availible in [moment.js](https://momentjs.com/docs/#/displaying/format/) 
 * `enableResetBtn:?boolean` - add button, which clear selected daterange.
 * `datePeriods?: {label:string, start:Date, end:Date}[]` - a list of prepared ranges that will be displayed above the calendar.
 
