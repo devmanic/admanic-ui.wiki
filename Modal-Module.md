@@ -1,4 +1,4 @@
-Module, that adding ability show modal windows. Can show plain popups & with additional styling, that will depend from type: `'success'|'error'|'info'|'warning'`.
+Module, that adding ability show modal windows. Can show plain popups & with additional styling, that will depend from type: `success|error|info|warning`.
 ### Import
 
 ```
