@@ -26,7 +26,7 @@ export class AppModule {
 ```
 <adm-date-range-picker></adm-date-range-picker>
 ```
-![](https://photos-5.dropbox.com/t/2/AAAu9ghbrtjmDSkJt1OSqqc_iOUSl-2NgejEKqKvPYWLxg/12/416584311/png/32x32/1/_/1/2/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%202017-08-27%2013.29.51.png/ELDDsqsDGKY4IAIoAg/CzlKQWQO-vmWKJbjj3iNA1iIYHvI-RoX8REqgoLeukI?size=2048x1536&size_mode=3)
+![](https://media.giphy.com/media/l1J9HCWJwB4eiLCVO/giphy.gif)
 
 ## Inputs
 
