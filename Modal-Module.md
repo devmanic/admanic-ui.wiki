@@ -59,7 +59,7 @@ For working with popups used service `ModalManagerService`. It should be injecte
 
     `onClose?: Function` - callback function, that will be called when popup will be dismissed (by clicking on 'x' button, by clicking on 'negative' button,  or programmatically)
 
-* `dispose()` - remove popup and destroy container.
+* `dispose()` - remove popup and destroy container
 
 * `setRootViewContainerRef(vRef: ViewContainerRef)` - sets root ViewContainerRef, that used for rendering container for popups
 
