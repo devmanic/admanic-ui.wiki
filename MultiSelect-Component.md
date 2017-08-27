@@ -20,4 +20,4 @@ Based on the [select2](https://select2.github.io/) plugin.
 * `params: select2options` - [options](https://select2.github.io/options.html) that available for select2 jquery plugin.
 
 ### Outputs
-Every [public event](https://select2.github.io/options.html#events) that select2 triggered can be handling using output syntax
+Every [public event](https://select2.github.io/options.html#events) that select2 triggered can be handling using output bindings
