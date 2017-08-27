@@ -61,3 +61,35 @@ For working with popups used service `ModalManagerService`. It should be injecte
 * `dispose()` - remove popup and destroy container.
 
 * `setRootViewContainerRef(vRef: ViewContainerRef)` - sets root ViewContainerRef, that used for rendering container for popups
+
+***
+
+### Exmaple
+
+```
+import { ModalManagerService } from 'admanic-ui';
+
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+
+  constructor(private modalService: ModalManagerService) {
+  }
+
+  showModal() {
+    this.modalService.show({
+      title: 'Modal title',
+      type: 'success',
+      content: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.'
+    })
+  }
+}
+```
+<img src="https://content.screencast.com/users/MaksZhitlov/folders/Jing/media/c0c32ad0-0407-4092-bb34-3f4efa6850a5/00000235.png" width="500">
+
+or without `type` param:
+
+<img src="https://content.screencast.com/users/MaksZhitlov/folders/Jing/media/fb9dd514-3361-4b43-aa4c-2f597a62c4b6/00000236.png" width="500">
