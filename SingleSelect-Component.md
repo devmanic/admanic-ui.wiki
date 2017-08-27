@@ -36,9 +36,36 @@ Need declare global variable: **SERVER**, that will be used for ajax requests:
    
    Flat array. Every array element should have following format:
    ```
-    export interface OptionModel {
+   interface OptionModel {
       value: string | number;
       label: string;
       hidden?: boolean;
     }
    ```
+   Nested array (used for grouping items):
+   ```
+   interface OptionWithGroupModel {
+      name: string; // group name
+      values: OptionModel[];
+   }
+   ```
+
+* `placeholder: string = 'Select option'` - text, that will be shown in component until value not selected
+
+* `showAddNewBtn: boolean = false` - if set true will be added '+ add new' button
+   <img src="https://content.screencast.com/users/MaksZhitlov/folders/Jing/media/1d7b3378-28ff-4555-aa22-34b19e437cce/00000237.png" width="300" align="middle">
+
+* `viewPath?:string` - the path will be available for viewing the selected resource. Should be used with `adm-input-container` 
+   by clicking on icon in new tab will be opened link with specified path <img width="350" align="middle" src="https://dr5mo5s7lqrtc.cloudfront.net/items/2S1g3Q330P1J25090x3q/Screen%20Recording%202017-08-27%20at%2004.31%20%D0%9F%D0%9F.gif?X-CloudApp-Visitor-Id=962c1dc94c19a53487335961f75937de&v=fb0afea6">
+
+### Outputs
+
+* `hide:EventEmitter<null>` - will be emitted on hide dropdown list
+
+* `show: EventEmitter<null>` - will be emitted on shown dropdown list
+
+* `selected:EventEmitter<OptionModel>` - will be emitted when value selected from UI or programmatically
+
+* `onAddClick:EventEmitter<null>` - will be emitted when user click on button that was added using input `showAddNewBtn`
+
+* `newEntityAdd:EventEmitter<sting>` - will be emitted when user add new entity to list *(trough `allowCreateEntity ` param)*
