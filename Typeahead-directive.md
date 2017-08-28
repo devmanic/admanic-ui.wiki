@@ -29,5 +29,11 @@ searchTypeahead = (text$: Observable<string>) => {
 
 ### Inputs
 
-* `admTypeahead: (text: Observable<string>) => Observable<any[]>` 
-   
+* `admTypeahead: (text: Observable<string>) => Observable<string[]>` 
+   a function that takes an Observable string, and should return a Observable array. Inside can sort the array depending on the term or sending a request to the server. Will be called when the user enters characters in the input.
+
+* `debounceTime: number = 100` - the delay before calling the function specified in the input `admTypeahead`
+
+### Outputs
+
+* `selectItem = new EventEmitter<{result:string}>()` - emitted when user select some item from list
