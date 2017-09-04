@@ -19,7 +19,7 @@ export class AppModule {
 }
 ```
 
-### Basic Usage
+## Basic Usage
 
 ```
 <table adm-table
@@ -34,6 +34,27 @@ export class AppModule {
 </table>
 ```
 
-## Inputs
+Every `<td>` tag should have `admColumn` attribute. Value of this attribute should match with id of some element from `columns` input. Depend on this it will be sorted & hidden.
 
-`columns:{name:string, id:string, sortable?:boolean}[]` - adds headers (`thead`) to the table. if sortable is true - when user clicks on this column will be emitted `onSortBy` event.
+
+### Inputs
+
+* `columns:{name:string, id:string, sortable?:boolean}[]` - adds headers (`thead`) to the table. if sortable is true - when user clicks on this column will be emitted `onSortBy` event.
+
+    <img src="https://content.screencast.com/users/MaksZhitlov/folders/Jing/media/b2bcd9ef-d3a5-45c2-8eca-5a8b40b79c58/00000040.png" width="500">
+
+* `listData:any[]` -  data array, that will be iterated in table body
+
+* `activeSortByField:string` - id of item from `columns`, by which is now data sorted
+
+* `activeSortOrder:number<1|0>` - specifies the sort order
+
+* `all_check:boolean` - if set true, all items in the `listData` array will receive `checked:true` param. used 2 way-data binding
+
+### Outputs
+
+* `onSortBy:EventEmitter<string>` - will be emitted on click by sortable header
+
+* `onCheckedAllItem: EventEmitter<any>` - emitted when every item in the array will receive `checked:true` property 
+
+* `all_checkChange:EventEmitter<boolean>` - will be emitted when value of `all_check` variable changed (true or false)
