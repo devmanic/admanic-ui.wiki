@@ -33,3 +33,7 @@ export class AppModule {
   </tr>
 </table>
 ```
+
+## Inputs
+
+`columns:{name:string, id:string, sortable?:boolean}[]` - adds headers (`thead`) to the table. if sortable is true - when user clicks on this column will be emitted `onSortBy` event.
